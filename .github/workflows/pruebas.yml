@@ -1,0 +1,8 @@
+name: Pruebas
+on: [push, pull_request]
+jobs: 
+  probar:
+    runs-on: ubuntu-lastet
+    steps: 
+      - uses: action/checkout@v4
+      - run: python3 registroNotas.py
